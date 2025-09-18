@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.applicationaccess</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadIdentifier</key>
+      <string>com.gremlin.allowall</string>
+      <key>PayloadUUID</key>
+      <string>9D49B77A-BA2D-4C27-BC8F-2F82E5F41C0E</string>
+      <key>PayloadEnabled</key>
+      <true/>
+      <key>PayloadDisplayName</key>
+      <string>Allow Everything</string>
+
+      <!-- Explicitly enable everything -->
+      <key>allowSafari</key><true/>
+      <key>allowAppStore</key><true/>
+      <key>allowiTunes</key><true/>
+      <key>allowiBooksStore</key><true/>
+      <key>allowAppInstallation</key><true/>
+      <key>allowAppRemoval</key><true/>
+      <key>allowAccountModification</key><true/>
+      <key>allowCloudDocumentSync</key><true/>
+      <key>allowCloudPhotoLibrary</key><true/>
+      <key>allowManagedAppsCloudSync</key><true/>
+      <key>allowExplicitContent</key><true/>
+      <key>allowNews</key><true/>
+      <key>allowPodcasts</key><true/>
+      <key>allowMultiplayerGaming</key><true/>
+      <key>allowAddingGameCenterFriends</key><true/>
+      <key>allowSiri</key><true/>
+      <key>allowSiriWebSearch</key><true/>
+      <key>allowSiriExplicitLanguage</key><true/>
+      <key>allowAirDrop</key><true/>
+      <key>allowAirPrint</key><true/>
+      <key>allowScreenShot</key><true/>
+      <key>allowScreenRecording</key><true/>
+    </dict>
+  </array>
+
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadIdentifier</key>
+  <string>com.gremlin.fullaccess</string>
+  <key>PayloadUUID</key>
+  <string>1E2E40AB-8427-42B5-B511-ABC123DEF456</string>
+  <key>PayloadDisplayName</key>
+  <string>Full Access Profile</string>
+  <key>PayloadDescription</key>
+  <string>Profile that allows everything (opposite of restrictions).</string>
+  <key>PayloadOrganization</key>
+  <string>Gremlin Labs</string>
+</dict>
+</plist>
